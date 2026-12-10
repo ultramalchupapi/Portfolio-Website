@@ -88,7 +88,7 @@ header {
     width: 400px;
     height: 700px;
     margin: 0;
-    animation: slide-in 1s ease-in;
+    animation: slide-in 0.2s ease-in;
 }
 
 
@@ -353,12 +353,26 @@ header {
 
 @keyframes slide-in {
     0% {
-        transform: translateX(25px);
-        transform: translateY(-10px);
         opacity: 0;
+        scale: 0;
     }
     100% {
-        transform: translateX(0px);
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+.pop-up {
+    animation: pop-up-motion 0.3s;
+    animation-timeline: view();
+}
+
+@keyframes pop-up-motion {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to {
         transform: translateY(0px);
         opacity: 1;
     }
