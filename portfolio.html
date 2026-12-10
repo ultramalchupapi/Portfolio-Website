@@ -12,24 +12,29 @@
 <body>
     <nav>
         <h2 class="web-title">
-            <span>L</span> Lesego .T
+            <a href="#home">
+                <span>L</span> Lesego T.
+            </a>
         </h2>
         <ul>
-            <li><a href="about" class="active">About</a></li>
-            <li><a href="about">Skills</a></li>
-            <li><a href="about">My Work</a></li>
-            <li><a href="about">Contact</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#my-work">My Work</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
-    <header>
+    <header id="home">
         <div class="header-left">
-            <p>Hello World, I'm Lesego Tabane</p>
+            <p>Hello World, Lesego Tabane here</p>
             <h1>Full Stack Developer</h1>
-            <p>A self made, self motivated full stack web developer from <i class="fa-solid fa-location-dot"></i>Hammanskraal</p>
+            <p>A self made, self motivated full stack web developer from <a href="https://maps.app.goo.gl/9b6oJTqGxP2Gp4ET8" target="_blank"><i
+                        class="fa-solid fa-location-dot"></i>Hammanskraal</a></p>
             <div>
-                <i class="fa-brands fa-github"></i>
-                <i class="fa-brands fa-linkedin-in"></i>
-                <i class="fa-brands fa-instagram"></i>
+                <a href="https://github.com/ultramalchupapi" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/lesego-tabane-59ab41320/" target="_blank"><i
+                        class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://www.instagram.com/ultramal_chupapi/" target="_blank"><i
+                        class="fa-brands fa-instagram"></i></a>
             </div>
         </div>
         <div class="header-right">
@@ -39,15 +44,184 @@
     <main>
         <div id="about">
             <h1>About</h1>
+            <p class="p">Some details about me</p>
+            <div class="about">
+                <div class="academic-transcript">
+                    <img src="./image.png" />
+                </div>
+                <div class="about-info">
+                    <p>Self-taught Full Stack Web Developer who has built practical projects and continuously expanded technical skills through independent learning. Eager to apply strong problem-solving abilities and a proactive learning mindset in a professional
+                        software development environment.</p>
+                    <hr />
+                    <ul>
+                        <li><span><i class="fa-regular fa-file-lines"></i> Qualification:</span> <span>Bachelor of
+                                Information Technology in Business Systems</span></li>
+                        <li><span><i class="fa-solid fa-chart-line"></i> NQF:</span> <span>Level 7</span></li>
+                        <li><span><i class="fa-solid fa-calendar"> </i> Year of completion:</span> <span> 2026</span>
+                        </li>
+                        <li><span> Institution:<i class="fa-solid fa-school"></i></span> <span>Rosebank International
+                                Pretoria Central</span> </li>
+                    </ul>
+                </div>
+            </div>
+
         </div>
         <div id="skills">
             <h1>Skills</h1>
+            <p class="p">Knowlodged In</p>
+            <div class="skills">
+                <h2>My Tech Stack</h2>
+                <div class="skills-logos">
+                    <div class="skill-logo">
+                        <i class="fa-brands fa-mdb"></i>
+                        <p>Mongo DB</p>
+                    </div>
+                    <div class="skill-logo"><span>ex</span>
+                        <p>Express JS</p>
+                    </div>
+                    <div class="skill-logo"><i class="fa-brands fa-react"></i>
+                        <p>React JS</p>
+                    </div>
+                    <div class="skill-logo"><i class="fa-brands fa-node"></i>
+                        <p>Node JS</p>
+                    </div>
+                    <div class="skill-logo"><i class="fa-brands fa-js"></i>
+                        <p>JavaScript</p>
+                    </div>
+                    <div class="skill-logo"><i class="fa-brands fa-tailwind-css"></i>
+                        <p>Tailwind CSS</p>
+                    </div>
+                    <div class="skill-logo"><i class="fa-brands fa-css3"></i>
+                        <p>CSS</p>
+                    </div>
+                    <div class="skill-logo"><span>Firebase</span></div>
+
+
+
+
+
+
+
+
+                </div>
+            </div>
+
         </div>
         <div id="my-work">
             <h1>My Work</h1>
+            <p>A list of a few projects</p>
+            <div class="workcontainers">
+                <a href="https://chat-practice-c6651.web.app/signup" target="_blank" class="workcontainer">
+                    <img src="./chat-app.jpeg" alt="work-img">
+                    <h2>Firebase Chat App</h2>
+                    <div class="language">
+                        <span>html</span>
+                        <span>firebase</span>
+                        <span>css</span>
+                        <span>js</span>
+                    </div>
+
+                    <span href="https://chat-practice-c6651.web.app/signup" target="_blank">
+                        <i class="fa-solid fa-link"></i></span>
+                </a>
+
+                <a href="https://ultramalchupapi.github.io/Recipe-Finder-JS/Recipe%20Finder/" target="_blank" class="workcontainer">
+                    <img src="./recipe-finder.jpeg" alt="work-img">
+                    <h2>Recipe Finder</h2>
+                    <div class="language">
+                        <span>html</span>
+                        <span>css</span>
+                        <span>js</span>
+                    </div>
+                    <span><i class="fa-solid fa-link"></i></span>
+                </a>
+                <a href="https://ultramalchupapi.github.io/Todo-App-JS/New%20To-Do%20list/" target="_blank" class="workcontainer">
+                    <img src="./todo.jpeg" alt="work-img">
+                    <h2>To-Do App</h2>
+                    <div class="language">
+                        <span>html</span>
+                        <span>css</span>
+                        <span>js</span>
+                    </div>
+                    <span><i class="fa-solid fa-link"></i></span>
+                </a>
+                <a href="https://ultramalchupapi.github.io/Quiz-App-JS/Quiz%20App/" target="_blank" class="workcontainer">
+                    <img src="./quiz.jpeg" alt="work-img">
+                    <h2>Quiz App</h2>
+                    <div class="language">
+                        <span>html</span>
+                        <span>css</span>
+                        <span>js</span>
+                    </div>
+                    <span><i  class="fa-solid fa-link"></i></span>
+                </a>
+                <a href="https://ultramalchupapi.github.io/New-Improved-Password-Generator-JS/New%20Password%20Generator%20(1)/" target="_blank" class="workcontainer">
+                    <img src="./password-gen.jpeg" alt="work-img">
+                    <h2>Random Password Generator</h2>
+                    <div class="language">
+                        <span>html</span>
+                        <span>css</span>
+                        <span>js</span>
+                    </div>
+                    <span><i class="fa-solid fa-link"></i></span>
+                </a>
+                <a href="https://ultramalchupapi.github.io/Random-Colour-Generator-JS/random%20color%20generator/" target="_blank" class="workcontainer">
+                    <img src="./color-gen.jpeg" alt="work-img">
+                    <h2>Random Color Generator</h2>
+                    <div class="language">
+                        <span>html</span>
+                        <span>css</span>
+                        <span>js</span>
+                    </div>
+                    <span><i class="fa-solid fa-link"></i></span>
+                </a>
+                <a href="https://ultramalchupapi.github.io/Weather-App-JS/weatherApp/" target="_blank" class="workcontainer">
+                    <img src="./weather-app.jpeg" alt="work-img">
+                    <h2>Weather App</h2>
+                    <div class="language">
+                        <span>html</span>
+                        <span>css</span>
+                        <span>js</span>
+                    </div>
+                    <span><i class="fa-solid fa-link"></i></span>
+                </a>
+                <a href="https://ultramalchupapi.github.io/Expense-Tracker-JS/expense-tracker/" target="_blank" class="workcontainer">
+                    <img src="./expense-tracker.jpeg" alt="work-img">
+                    <h2>Expense Tracker</h2>
+                    <div class="language">
+                        <span>html</span>
+                        <span>css</span>
+                        <span>js</span>
+                    </div>
+                    <span><i  class="fa-solid fa-link"></i></span>
+                </a>
+
+            </div>
+            <a href="https://github.com/ultramalchupapi" class="more-projects"><i  class="fa-solid fa-link"></i> More Projects</a>
         </div>
         <div id="contact">
-            <h1>Contact</h1>
+            <div class="contact">
+                <h1>Contact</h1>
+                <p class="header-text">Get in touch</p>
+                <div class="contact-containers">
+                    <div class="contact-container">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Email</span>
+                        <p>lesegojairusjunior@gmail.com</p>
+                    </div>
+                    <div class="contact-container">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>Phone</span>
+                        <p>+27 (68) 509 8919</p>
+                    </div>
+                    <div class="contact-container">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <span>Linkedin</span>
+                        <a href="https://www.linkedin.com/in/lesego-tabane-59ab41320/" target="_blank">@Lesego
+                            Tabane</a>
+                    </div>
+                </div>
+            </div>
         </div>
     </main>
     <footer>
