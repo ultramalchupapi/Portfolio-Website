@@ -31,6 +31,7 @@ nav {
     padding: 30px 50px;
     position: sticky;
     top: 0;
+    z-index: 1;
 }
 
 .web-title span {
@@ -88,7 +89,7 @@ header {
     width: 400px;
     height: 700px;
     margin: 0;
-    animation: slide-in 0.2s ease-in;
+    animation: fade-up 0.4s ease-in;
 }
 
 
@@ -363,11 +364,44 @@ header {
 }
 
 .pop-up {
-    animation: pop-up-motion 0.3s;
+    animation: pop-up-motion both;
     animation-timeline: view();
+    animation-range: entry 20% cover 100vh;
+}
+
+.fade-up {
+    animation: fade-up 0.5s ease;
+}
+
+.reveal {
+    animation: reveal;
+    animation-timeline: view();
+    animation-range: entry 20% cover 100vh;
 }
 
 @keyframes pop-up-motion {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes fade-up {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+eyframes reveal {
     from {
         transform: translateY(100px);
         opacity: 0;
