@@ -5,7 +5,7 @@
 }
 
 :root {
-    --primary-color: rgb(6, 227, 227);
+    --primary-color: rgba(59, 193, 193, 0.707);
     --light-black: rgba(128, 128, 128, 0.104);
     --dark-gray: rgb(195, 195, 195);
 }
@@ -259,6 +259,8 @@ header {
 .workcontainers {
     display: flex;
     overflow-x: scroll;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
     width: 100%;
     padding: 20px;
     margin: 50px auto;
@@ -296,7 +298,7 @@ header {
 }
 
 .workcontainer:active {
-    transform: translateY(0px);
+    transform: scale(1.1);
 }
 
 .workcontainer img {
@@ -365,8 +367,7 @@ header {
 
 .pop-up {
     animation: pop-up-motion both;
-    animation-timeline: view();
-    animation-range: entry 20% cover 100vh;
+    animation-timeline: view(50% 20%);
 }
 
 .fade-up {
@@ -375,8 +376,12 @@ header {
 
 .reveal {
     animation: reveal;
-    animation-timeline: view();
-    animation-range: entry 20% cover 100vh;
+    animation-timeline: view(60% 0%);
+}
+
+.image-reveal {
+    animation: image-reveal-anim;
+    animation-timeline: view(50% 20%);
 }
 
 @keyframes pop-up-motion {
@@ -401,13 +406,26 @@ header {
     }
 }
 
-eyframes reveal {
+@keyframes reveal {
     from {
-        transform: translateY(100px);
-        opacity: 0;
+        filter: blur(5px);
+        scale: 0.5;
     }
     to {
         transform: translateY(0px);
-        opacity: 1;
+        filter: none;
+        scale: 1;
+    }
+}
+
+@keyframes image-reveal-anim {
+    from {
+        filter: saturate(0) contrast(4) brightness(0.1) blur(5px);
+        scale: 0.5;
+    }
+    to {
+        transform: translateY(0px);
+        filter: none;
+        scale: 1;
     }
 }
