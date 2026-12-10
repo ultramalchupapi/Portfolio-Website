@@ -321,7 +321,26 @@ header {
 .language span {
     padding: 0 10px;
     border-radius: 10px;
-    border: 1px solid rgba(0, 0, 0, 0.168);
+}
+
+.language span:nth-child(1) {
+    color: #B22485;
+    background-color: #F7DFF5;
+}
+
+.language span:nth-child(2) {
+    color: #B25A2B;
+    background-color: #FFE3D2;
+}
+
+.language span:nth-child(3) {
+    color: #205C20;
+    background-color: #D6F8D6;
+}
+
+.language span:nth-child(4) {
+    color: #856404;
+    background-color: #fff3cd;
 }
 
 .more-projects {
