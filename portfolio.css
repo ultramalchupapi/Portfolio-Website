@@ -557,7 +557,7 @@ hr {
     /* contact */
     .contact-containers {
         display: flex;
-        margin: auto;
+        align-items: center;
         flex-direction: column;
     }
 }
