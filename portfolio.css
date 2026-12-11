@@ -393,7 +393,7 @@ hr {
 
 .reveal {
     animation: reveal;
-    animation-timeline: view(70% 0%);
+    animation-timeline: view(70% -5%);
 }
 
 .image-reveal {
@@ -483,7 +483,8 @@ hr {
         font-size: 30px;
     }
     .header-left div {
-        font-size: 20px;
+        font-size: 25px;
+        margin-top: 10px;
     }
     .header-right img {
         aspect-ratio: 1/1;
