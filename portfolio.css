@@ -381,7 +381,7 @@ hr {
 
 .reveal {
     animation: reveal;
-    animation-timeline: view(60% 0%);
+    animation-timeline: view(50% 0%);
 }
 
 .image-reveal {
@@ -488,11 +488,10 @@ hr {
     }
     #about,
     #skills,
-    #my-work,
-    #contact {
+    #my-work {
         display: flex;
         flex-direction: column;
-        padding: 50px 5px;
+        padding: 90px 5px;
     }
     .academic-transcript img {
         width: 100%;
