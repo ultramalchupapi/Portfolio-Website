@@ -477,7 +477,7 @@ hr {
         aspect-ratio: 1/1;
         scale: 0.6;
         margin: 0;
-        transform: translateX(-120px);
+        transform: translateX(-110px);
     }
     /* about */
     .about {
@@ -518,15 +518,15 @@ hr {
     }
     /* skills */
     .skills {
-        padding: 20px;
+        padding: 5px;
         border: 1px solid #99999969;
         border-radius: 10px;
-        margin: 30px auto;
+        margin: 5px auto;
         width: fit-content;
         box-shadow: 0px 0px 5px #33333317;
     }
     .skills-logos {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr 1fr 1fr;
     }
     /* my work */
     #my-work p,
