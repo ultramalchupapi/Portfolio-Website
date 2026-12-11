@@ -560,4 +560,8 @@ hr {
         display: flex;
         flex-direction: column;
     }
+    .contact-containers {
+    gap: 80px;
+    margin: 100px auto;
+}
 }
