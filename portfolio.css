@@ -199,6 +199,18 @@ hr {
     font-size: 30px;
 }
 
+.pending {
+    position: relative;
+}
+
+.fa-clock {
+    position: absolute;
+    top: 0px;
+    right: -5px;
+    scale: 0.4;
+    color: #3333335d;
+}
+
 
 /* my work */
 
@@ -381,7 +393,7 @@ hr {
 
 .reveal {
     animation: reveal;
-    animation-timeline: view(50% 0%);
+    animation-timeline: view(70% 0%);
 }
 
 .image-reveal {
@@ -492,6 +504,9 @@ hr {
         display: flex;
         flex-direction: column;
         padding: 90px 5px;
+    }
+    #contact {
+        margin: auto;
     }
     .academic-transcript img {
         width: 100%;
